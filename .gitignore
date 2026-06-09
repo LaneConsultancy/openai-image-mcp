@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.env
+generated-images/
+test-out/
+.DS_Store
